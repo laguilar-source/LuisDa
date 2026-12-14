@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor Rápido de Unidades</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Conversor Rápido de Unidades</h1>
+    <p class="subtitle">Convierte longitud, peso y temperatura al instante.</p>
+
+    <label for="category">Categoría</label>
+    <select id="category">
+      <option value="length">Longitud (m, cm, km, ft)</option>
+      <option value="weight">Peso (kg, g, lb)</option>
+      <option value="temperature">Temperatura (°C, °F, K)</option>
+    </label>
+
+    <label for="amount">Valor a convertir</label>
+    <input id="amount" type="number" step="any" value="100" placeholder="Escribe un número" />
+
+    <div class="row">
+      <div class="field">
+        <label for="fromUnit">Desde</label>
+        <select id="fromUnit"></select>
+      </div>
+
+      <button type="button" id="swapBtn" class="swap-btn" title="Intercambiar unidades">⇄</button>
+
+      <div class="field">
+        <label for="toUnit">A</label>
+        <select id="toUnit"></select>
+      </div>
+    </div>
+
+    <section class="result-box" aria-live="polite">
+      <span class="result-label">Resultado</span>
+      <p id="resultText" class="result-value">100 m = 328.084 ft</p>
+    </section>
+
+    <button type="button" id="clearBtn" class="clear-btn">Limpiar</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
